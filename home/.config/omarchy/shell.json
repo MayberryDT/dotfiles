@@ -76,6 +76,12 @@
         },
         {
           "id": "omarchy.workspaces"
+        },
+        {
+          "id": "nixfred.pulse",
+          "barSource": "ram",
+          "cpu.displayMode": 0,
+          "ram.groupByApp": false
         }
       ],
       "right": [
@@ -126,6 +132,9 @@
         },
         {
           "id": "co.animasai.rat-detective"
+        },
+        {
+          "id": "io.github.nixfred.tailscale-host-monitor"
         },
         {
           "id": "omarchy.microphone"
