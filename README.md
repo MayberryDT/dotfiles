@@ -18,6 +18,9 @@ The shell layout references separately installed community plugins. The active
 theme is recorded in `omarchy/current-theme.txt`; install themes and plugins
 through Omarchy before applying the corresponding settings.
 
+The local Ridgeline widget and its Tailscale watch list are excluded from this
+mirror. The public shell layout omits the entry for that local widget.
+
 Violet Current's palette is included at
 `home/.config/omarchy/themes/violet-current/colors.toml`. Its wallpaper artwork
 is maintained separately and excluded from this configuration mirror, along
