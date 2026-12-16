@@ -122,9 +122,6 @@
           "id": "tornikegomareli.talkify"
         },
         {
-          "id": "io.zet.helm"
-        },
-        {
           "id": "omaplug"
         },
         {
@@ -182,9 +179,6 @@
     },
     {
       "id": "tyler.nightlight"
-    },
-    {
-      "id": "io.zet.helm"
     },
     {
       "id": "io.github.erikrjohansson.machine-mark"
